@@ -17,7 +17,8 @@
 		cooling-maps {
 			trip0_cpu0 {
 				trip = <&pm6125_trip0>;
-				cooling-device = <&CPU0 7 7>;
+				/* The Sapphire CPU0 policy exposes cooling states 0 through 6. */
+				cooling-device = <&CPU0 6 6>;
 			};
 
 			trip0_cpu4 {
